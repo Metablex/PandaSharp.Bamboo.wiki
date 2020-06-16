@@ -6,3 +6,6 @@ It's recommended that you create this BambooApi once and not for every request b
 Example code:
 
 `var api = new BambooApi("https://my.bamboo.com", "MyUserName", "MyPassword");`
+
+That's all you need to set up in the first place. Now you can use your BambooApi to execute your first request.
+On the following pages, you will see what functions are currently supported.
