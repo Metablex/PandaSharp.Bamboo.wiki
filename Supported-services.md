@@ -1,5 +1,5 @@
 The following services for Bamboo REST API are currently supported.
-Please have a look into each detailed sections on which functions are available.
+Please take a look at each individual section which functions are available.
 Some of the services are currently missing more or less functionality.
 If your missing a very important function than just let me know.
 
