@@ -5,7 +5,17 @@ It's recommended that you create this BambooApi once and not for every request b
 
 Example code:
 
-`var api = new BambooApi("https://my.bamboo.com", "MyUserName", "MyPassword");`
+```var api = new BambooApi("https://my.bamboo.com", "MyUserName", "MyPassword");```
 
-That's all you need to set up in the first place. Now you can use your BambooApi to execute your first request.
-On the following pages, you will see what functions are currently supported.
+That's all you need to set up in the first place. Now you can use your BambooApi to create and set up your first request.
+After setting it up, you just have to call ExecuteAsync() and your request will be processed.
+
+Here is a simple example. On the following pages, you will see what services are currently supported and what options you'll have:
+
+```
+var response = await api
+    .ProjectRequest
+    .GetAllProjects()
+    .ExecuteAsync();
+```
+
