@@ -4,5 +4,5 @@
   * [Plan service](https://github.com/Metablex/PandaSharp/wiki/Plan-service)
   * Build service
   * [Search service](https://github.com/Metablex/PandaSharp/wiki/Search-service)
-  * User service
+  * [User service](https://github.com/Metablex/PandaSharp/wiki/User-service)
 * [Change log](https://github.com/Metablex/PandaSharp/wiki/Change-log)
