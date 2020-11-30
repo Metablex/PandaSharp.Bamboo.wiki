@@ -1,4 +1,4 @@
-This service handles all kinds of requests regarding Bamboo plans that are part of every project. 
+This service handles all kinds of requests regarding Bamboo plans that are part of every project.\
 The following functions are available:
 
 ## GetAllPlans()
