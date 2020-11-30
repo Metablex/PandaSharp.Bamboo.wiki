@@ -5,3 +5,4 @@
   * Build service
   * Search service
   * User service
+* [Change log](https://github.com/Metablex/PandaSharp/wiki/Change-log)
