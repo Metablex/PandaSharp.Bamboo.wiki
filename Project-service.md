@@ -1,4 +1,4 @@
-This service handles all kinds of requests regarding Bamboo projects. 
+This service handles all kinds of requests regarding Bamboo projects.\
 The following functions are available:
 
 ## GetAllProjects()
