@@ -1,5 +1,5 @@
 * [Getting started](https://github.com/Metablex/PandaSharp/wiki/Getting-started)
-* [Supported services](https://github.com/Metablex/PandaSharp/wiki/Supported-services)
+* Supported services
   * [Project service](https://github.com/Metablex/PandaSharp/wiki/Project-service)
   * Plan service
   * Build service
