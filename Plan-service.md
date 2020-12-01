@@ -10,7 +10,7 @@ Gets all plans that are currently available on Bamboo.
 | StartAtIndex(int startIndex)  | Starting index of result list (zero-based)                           |
 | IncludePlanInformation()      | Include additional information about plans, otherwise they are empty |
 
-## GetInformationOf(string projectKey, string planKey)
+## GetInformationOfPlan(string projectKey, string planKey)
 Returns some more detailed information about a single plan.
 
 _projectKey_  - Unique key that identifies the project\
@@ -21,7 +21,7 @@ _planKey_     - Unique key that identifies the plan
 | WithMaxBranchResults(int maxResult) | Limits the maximum amount of returned branch information             |
 | IncludePlanInformation()            | Include additional information about plans, otherwise they are empty |
 
-## GetBranchesOf(string projectKey, string planKey)
+## GetBranchesOfPlan(string projectKey, string planKey)
 Gets all the sub-plans (branches) of the given plan.
 
 _projectKey_  - Unique key that identifies the project\
@@ -33,7 +33,7 @@ _planKey_     - Unique key that identifies the plan
 | StartAtIndex(int startIndex)  | Starting index of result list (zero-based)    |
 | OnlyEnabledBranches()         | Only return branches that are enabled         |
 
-## GetArtifactsOf(string projectKey, string planKey)
+## GetArtifactsOfPlan(string projectKey, string planKey)
 Gets all the artifacts of the given plan.
 
 _projectKey_  - Unique key that identifies the project\
@@ -44,13 +44,13 @@ _planKey_     - Unique key that identifies the plan
 | WithMaxResult(int maxResult)  | Limits the maximum amount of returned results |
 | StartAtIndex(int startIndex)  | Starting index of result list (zero-based)    |
 
-## GetLabelsOf(string projectKey, string planKey)
+## GetLabelsOfPlan(string projectKey, string planKey)
 Gets all the labels of the given plan.
 
 _projectKey_  - Unique key that identifies the project\
 _planKey_     - Unique key that identifies the plan
 
-## GetVcsBranchesOf(string projectKey, string planKey)
+## GetVcsBranchesOfPlan(string projectKey, string planKey)
 Gets all the branches (of your version control system) of the given plan.
 
 _projectKey_  - Unique key that identifies the project\
