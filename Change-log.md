@@ -2,5 +2,6 @@
 * Initial release
 
 # Upcoming changes
-* Improved way of including deeper expansion levels
+* [Breaking change] Improved way of including deeper expansion levels
+* [Breaking change] Adjusted naming of some request methods
 * Added OAuth support (thanks to @soerendd)
