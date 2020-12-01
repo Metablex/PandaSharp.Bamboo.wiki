@@ -11,7 +11,7 @@ Gets all projects that are currently available on Bamboo.
 | IncludeEmptyProjects()        | Also projects without any plan will be returned                                 |
 | IncludePlanInformation()      | Include additional information about containing plans, otherwise they are empty |
 
-## GetInformationOf(string projectKey)
+## GetInformationOfProject(string projectKey)
 Returns some more detailed information about a single project.
 
 _projectKey_  - Unique key that identifies the project
