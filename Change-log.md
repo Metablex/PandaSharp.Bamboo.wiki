@@ -1,3 +1,10 @@
+# Release 1.1.0
+* [Breaking change] Reworked way of expansion of requests
+* [Breaking change] Some rewording of some request methods
+* Added OAuth authentification
+* #5: Add possibility to print request as string
+* #6: Add "size" information to ArtifactResponse
+
 # Release 1.0.0
 * Initial release
 
