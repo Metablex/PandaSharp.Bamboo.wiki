@@ -1,3 +1,6 @@
+# Release 1.1.1
+* No functional changes. Moved some code to a separate repo as basis for more wrappers that might come.
+
 # Release 1.1.0
 * [Breaking change] Reworked way of expansion of requests
 * [Breaking change] Some rewording of some request methods
